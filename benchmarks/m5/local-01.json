@@ -1,0 +1,1225 @@
+[
+  {
+    "files": 2,
+    "delivered": true,
+    "calls": 4,
+    "tools": 3,
+    "input": 1094,
+    "output": 41,
+    "cached": 797,
+    "missing": [],
+    "decision_retries": 0,
+    "outcome": "done",
+    "case": "first",
+    "arm": "react",
+    "seconds": 9.626124,
+    "maintenance": 0,
+    "usage": [
+      {
+        "input": 206,
+        "output": 18,
+        "cached": 0,
+        "ms": 6436,
+        "purpose": "react"
+      },
+      {
+        "input": 260,
+        "output": 10,
+        "cached": 223,
+        "ms": 1297,
+        "purpose": "react"
+      },
+      {
+        "input": 296,
+        "output": 10,
+        "cached": 269,
+        "ms": 1031,
+        "purpose": "react"
+      },
+      {
+        "input": 332,
+        "output": 3,
+        "cached": 305,
+        "ms": 718,
+        "purpose": "react"
+      }
+    ],
+    "versions": {},
+    "hits": [],
+    "gaps": [],
+    "published": null,
+    "recovered": false,
+    "writes": 1,
+    "manifest_sha256": "9827bd7587277131bee435d252cc1c32b1944b40cfe4594e023b50a75468301d"
+  },
+  {
+    "files": 2,
+    "delivered": true,
+    "calls": 7,
+    "tools": 3,
+    "input": 8533,
+    "output": 1429,
+    "cached": 3958,
+    "missing": [],
+    "decision_retries": 3,
+    "outcome": "done",
+    "case": "first",
+    "arm": "v5",
+    "seconds": 58.885304,
+    "maintenance": 0,
+    "usage": [
+      {
+        "input": 774,
+        "output": 633,
+        "cached": 0,
+        "ms": 25781,
+        "purpose": "boot_intake"
+      },
+      {
+        "input": 1076,
+        "output": 101,
+        "cached": 0,
+        "ms": 9047,
+        "purpose": "think"
+      },
+      {
+        "input": 1301,
+        "output": 105,
+        "cached": 1176,
+        "ms": 3344,
+        "purpose": "think"
+      },
+      {
+        "input": 1508,
+        "output": 105,
+        "cached": 1405,
+        "ms": 2858,
+        "purpose": "think"
+      },
+      {
+        "input": 1172,
+        "output": 143,
+        "cached": 0,
+        "ms": 7140,
+        "purpose": "think"
+      },
+      {
+        "input": 1204,
+        "output": 174,
+        "cached": 0,
+        "ms": 7468,
+        "purpose": "think"
+      },
+      {
+        "input": 1498,
+        "output": 168,
+        "cached": 1377,
+        "ms": 2671,
+        "purpose": "think"
+      }
+    ],
+    "versions": {},
+    "hits": [],
+    "gaps": [],
+    "published": null,
+    "recovered": false,
+    "writes": 1,
+    "manifest_sha256": "9827bd7587277131bee435d252cc1c32b1944b40cfe4594e023b50a75468301d"
+  },
+  {
+    "files": 2,
+    "delivered": true,
+    "calls": 2,
+    "tools": 3,
+    "input": 1046,
+    "output": 28,
+    "cached": 395,
+    "missing": [],
+    "decision_retries": 0,
+    "outcome": "done",
+    "case": "first",
+    "arm": "frozen",
+    "seconds": 3.664004,
+    "maintenance": 0,
+    "usage": [
+      {
+        "input": 382,
+        "output": 14,
+        "cached": 0,
+        "ms": 2108,
+        "purpose": "v6_goal"
+      },
+      {
+        "input": 664,
+        "output": 14,
+        "cached": 395,
+        "ms": 1281,
+        "purpose": "v6_goal"
+      }
+    ],
+    "versions": {},
+    "hits": [],
+    "gaps": [
+      "csv",
+      "txt"
+    ],
+    "published": null,
+    "recovered": false,
+    "writes": 1,
+    "manifest_sha256": "9827bd7587277131bee435d252cc1c32b1944b40cfe4594e023b50a75468301d"
+  },
+  {
+    "files": 2,
+    "delivered": true,
+    "calls": 2,
+    "tools": 3,
+    "input": 1055,
+    "output": 32,
+    "cached": 397,
+    "missing": [],
+    "decision_retries": 0,
+    "outcome": "done",
+    "case": "first",
+    "arm": "learn",
+    "seconds": 3.272857,
+    "maintenance": 0.151863,
+    "usage": [
+      {
+        "input": 382,
+        "output": 16,
+        "cached": 0,
+        "ms": 1781,
+        "purpose": "v6_goal"
+      },
+      {
+        "input": 673,
+        "output": 16,
+        "cached": 397,
+        "ms": 1172,
+        "purpose": "v6_goal"
+      }
+    ],
+    "versions": {},
+    "hits": [],
+    "gaps": [
+      "csv",
+      "txt"
+    ],
+    "published": 1,
+    "recovered": false,
+    "writes": 1,
+    "manifest_sha256": "9827bd7587277131bee435d252cc1c32b1944b40cfe4594e023b50a75468301d"
+  },
+  {
+    "files": 6,
+    "delivered": true,
+    "calls": 8,
+    "tools": 3,
+    "input": 9809,
+    "output": 1901,
+    "cached": 3680,
+    "missing": [],
+    "decision_retries": 3,
+    "outcome": "done",
+    "case": "repeat",
+    "arm": "v5",
+    "seconds": 60.40471,
+    "maintenance": 0,
+    "usage": [
+      {
+        "input": 774,
+        "output": 488,
+        "cached": 0,
+        "ms": 12750,
+        "purpose": "boot_intake"
+      },
+      {
+        "input": 1606,
+        "output": 590,
+        "cached": 0,
+        "ms": 17625,
+        "purpose": "boot_update"
+      },
+      {
+        "input": 1000,
+        "output": 187,
+        "cached": 0,
+        "ms": 6781,
+        "purpose": "think"
+      },
+      {
+        "input": 1306,
+        "output": 114,
+        "cached": 999,
+        "ms": 3406,
+        "purpose": "think"
+      },
+      {
+        "input": 1522,
+        "output": 114,
+        "cached": 1419,
+        "ms": 2843,
+        "purpose": "think"
+      },
+      {
+        "input": 1093,
+        "output": 131,
+        "cached": 0,
+        "ms": 6811,
+        "purpose": "think"
+      },
+      {
+        "input": 1125,
+        "output": 138,
+        "cached": 0,
+        "ms": 6921,
+        "purpose": "think"
+      },
+      {
+        "input": 1383,
+        "output": 139,
+        "cached": 1262,
+        "ms": 2577,
+        "purpose": "think"
+      }
+    ],
+    "versions": {},
+    "hits": [],
+    "gaps": [],
+    "published": null,
+    "recovered": false,
+    "writes": 1,
+    "manifest_sha256": "e91af54548b213901c46ac643b1144fcba1f481a6450df62037628572ca84350"
+  },
+  {
+    "files": 6,
+    "delivered": true,
+    "calls": 2,
+    "tools": 3,
+    "input": 1237,
+    "output": 28,
+    "cached": 395,
+    "missing": [],
+    "decision_retries": 0,
+    "outcome": "done",
+    "case": "repeat",
+    "arm": "frozen",
+    "seconds": 4.550576,
+    "maintenance": 0,
+    "usage": [
+      {
+        "input": 382,
+        "output": 14,
+        "cached": 0,
+        "ms": 2156,
+        "purpose": "v6_goal"
+      },
+      {
+        "input": 855,
+        "output": 14,
+        "cached": 395,
+        "ms": 2171,
+        "purpose": "v6_goal"
+      }
+    ],
+    "versions": {},
+    "hits": [],
+    "gaps": [
+      "csv",
+      "txt"
+    ],
+    "published": null,
+    "recovered": false,
+    "writes": 1,
+    "manifest_sha256": "e91af54548b213901c46ac643b1144fcba1f481a6450df62037628572ca84350"
+  },
+  {
+    "files": 6,
+    "delivered": true,
+    "calls": 0,
+    "tools": 3,
+    "input": 0,
+    "output": 0,
+    "cached": 0,
+    "missing": [],
+    "decision_retries": 0,
+    "outcome": "done",
+    "case": "repeat",
+    "arm": "learn",
+    "seconds": 0.181322,
+    "maintenance": 0.008162,
+    "usage": [],
+    "versions": {
+      "txt": 1,
+      "csv": 1
+    },
+    "hits": [
+      "csv",
+      "txt"
+    ],
+    "gaps": [],
+    "published": 1,
+    "recovered": false,
+    "writes": 1,
+    "manifest_sha256": "e91af54548b213901c46ac643b1144fcba1f481a6450df62037628572ca84350"
+  },
+  {
+    "files": 6,
+    "delivered": true,
+    "calls": 4,
+    "tools": 3,
+    "input": 1094,
+    "output": 41,
+    "cached": 797,
+    "missing": [],
+    "decision_retries": 0,
+    "outcome": "done",
+    "case": "repeat",
+    "arm": "react",
+    "seconds": 3.423658,
+    "maintenance": 0,
+    "usage": [
+      {
+        "input": 206,
+        "output": 18,
+        "cached": 0,
+        "ms": 1327,
+        "purpose": "react"
+      },
+      {
+        "input": 260,
+        "output": 10,
+        "cached": 223,
+        "ms": 469,
+        "purpose": "react"
+      },
+      {
+        "input": 296,
+        "output": 10,
+        "cached": 269,
+        "ms": 485,
+        "purpose": "react"
+      },
+      {
+        "input": 332,
+        "output": 3,
+        "cached": 305,
+        "ms": 983,
+        "purpose": "react"
+      }
+    ],
+    "versions": {},
+    "hits": [],
+    "gaps": [],
+    "published": null,
+    "recovered": false,
+    "writes": 1,
+    "manifest_sha256": "e91af54548b213901c46ac643b1144fcba1f481a6450df62037628572ca84350"
+  },
+  {
+    "files": 6,
+    "delivered": true,
+    "calls": 3,
+    "tools": 4,
+    "input": 2310,
+    "output": 42,
+    "cached": 1189,
+    "missing": [],
+    "decision_retries": 0,
+    "outcome": "done",
+    "case": "variant",
+    "arm": "frozen",
+    "seconds": 4.63823,
+    "maintenance": 0,
+    "usage": [
+      {
+        "input": 391,
+        "output": 14,
+        "cached": 0,
+        "ms": 1313,
+        "purpose": "v6_goal"
+      },
+      {
+        "input": 772,
+        "output": 14,
+        "cached": 404,
+        "ms": 1922,
+        "purpose": "v6_goal"
+      },
+      {
+        "input": 1147,
+        "output": 14,
+        "cached": 785,
+        "ms": 1172,
+        "purpose": "v6_goal"
+      }
+    ],
+    "versions": {},
+    "hits": [],
+    "gaps": [
+      "csv",
+      "json",
+      "txt"
+    ],
+    "published": null,
+    "recovered": false,
+    "writes": 1,
+    "manifest_sha256": "dd1b56e2124cfbdba4d9fa41737b913ef88eadad6274073d17c95676bba86ba6"
+  },
+  {
+    "files": 6,
+    "delivered": true,
+    "calls": 1,
+    "tools": 4,
+    "input": 1006,
+    "output": 16,
+    "cached": 0,
+    "missing": [],
+    "decision_retries": 0,
+    "outcome": "done",
+    "case": "variant",
+    "arm": "learn",
+    "seconds": 2.703358,
+    "maintenance": 0.157562,
+    "usage": [
+      {
+        "input": 1006,
+        "output": 16,
+        "cached": 0,
+        "ms": 2313,
+        "purpose": "v6_goal"
+      }
+    ],
+    "versions": {
+      "txt": 1,
+      "csv": 1
+    },
+    "hits": [
+      "csv",
+      "txt"
+    ],
+    "gaps": [
+      "json"
+    ],
+    "published": 2,
+    "recovered": false,
+    "writes": 1,
+    "manifest_sha256": "dd1b56e2124cfbdba4d9fa41737b913ef88eadad6274073d17c95676bba86ba6"
+  },
+  {
+    "files": 6,
+    "delivered": true,
+    "calls": 5,
+    "tools": 4,
+    "input": 1539,
+    "output": 59,
+    "cached": 1206,
+    "missing": [],
+    "decision_retries": 0,
+    "outcome": "done",
+    "case": "variant",
+    "arm": "react",
+    "seconds": 2.845637,
+    "maintenance": 0,
+    "usage": [
+      {
+        "input": 215,
+        "output": 26,
+        "cached": 0,
+        "ms": 1109,
+        "purpose": "react"
+      },
+      {
+        "input": 277,
+        "output": 10,
+        "cached": 240,
+        "ms": 390,
+        "purpose": "react"
+      },
+      {
+        "input": 313,
+        "output": 10,
+        "cached": 286,
+        "ms": 389,
+        "purpose": "react"
+      },
+      {
+        "input": 349,
+        "output": 10,
+        "cached": 322,
+        "ms": 406,
+        "purpose": "react"
+      },
+      {
+        "input": 385,
+        "output": 3,
+        "cached": 358,
+        "ms": 360,
+        "purpose": "react"
+      }
+    ],
+    "versions": {},
+    "hits": [],
+    "gaps": [],
+    "published": null,
+    "recovered": false,
+    "writes": 1,
+    "manifest_sha256": "dd1b56e2124cfbdba4d9fa41737b913ef88eadad6274073d17c95676bba86ba6"
+  },
+  {
+    "files": 6,
+    "delivered": false,
+    "calls": 15,
+    "tools": 2,
+    "input": 18507,
+    "output": 2979,
+    "cached": 11257,
+    "missing": [
+      "json"
+    ],
+    "decision_retries": 6,
+    "outcome": "invalid_decision",
+    "case": "variant",
+    "arm": "v5",
+    "seconds": 67.194358,
+    "maintenance": 0,
+    "usage": [
+      {
+        "input": 777,
+        "output": 234,
+        "cached": 0,
+        "ms": 6405,
+        "purpose": "boot_intake"
+      },
+      {
+        "input": 1043,
+        "output": 234,
+        "cached": 1010,
+        "ms": 3796,
+        "purpose": "boot_intake"
+      },
+      {
+        "input": 953,
+        "output": 428,
+        "cached": 0,
+        "ms": 8514,
+        "purpose": "boot_update"
+      },
+      {
+        "input": 1408,
+        "output": 421,
+        "cached": 952,
+        "ms": 7280,
+        "purpose": "boot_update"
+      },
+      {
+        "input": 1029,
+        "output": 452,
+        "cached": 0,
+        "ms": 9655,
+        "purpose": "boot_update"
+      },
+      {
+        "input": 1513,
+        "output": 301,
+        "cached": 1480,
+        "ms": 5063,
+        "purpose": "boot_update"
+      },
+      {
+        "input": 1030,
+        "output": 89,
+        "cached": 0,
+        "ms": 5203,
+        "purpose": "think"
+      },
+      {
+        "input": 1243,
+        "output": 93,
+        "cached": 1118,
+        "ms": 1844,
+        "purpose": "think"
+      },
+      {
+        "input": 1438,
+        "output": 93,
+        "cached": 1335,
+        "ms": 1890,
+        "purpose": "think"
+      },
+      {
+        "input": 1111,
+        "output": 95,
+        "cached": 0,
+        "ms": 3500,
+        "purpose": "think"
+      },
+      {
+        "input": 1330,
+        "output": 99,
+        "cached": 1205,
+        "ms": 2438,
+        "purpose": "think"
+      },
+      {
+        "input": 1531,
+        "output": 99,
+        "cached": 1428,
+        "ms": 2561,
+        "purpose": "think"
+      },
+      {
+        "input": 1144,
+        "output": 115,
+        "cached": 0,
+        "ms": 3984,
+        "purpose": "think"
+      },
+      {
+        "input": 1361,
+        "output": 111,
+        "cached": 1258,
+        "ms": 2109,
+        "purpose": "think"
+      },
+      {
+        "input": 1596,
+        "output": 115,
+        "cached": 1471,
+        "ms": 2156,
+        "purpose": "think"
+      }
+    ],
+    "versions": {},
+    "hits": [],
+    "gaps": [],
+    "published": null,
+    "recovered": false,
+    "writes": 0,
+    "manifest_sha256": null
+  },
+  {
+    "files": 8,
+    "delivered": true,
+    "calls": 0,
+    "tools": 3,
+    "input": 0,
+    "output": 0,
+    "cached": 0,
+    "missing": [],
+    "decision_retries": 0,
+    "outcome": "done",
+    "case": "holdout",
+    "arm": "learn",
+    "seconds": 0.20404,
+    "maintenance": 0,
+    "usage": [],
+    "versions": {
+      "csv": 2,
+      "json": 2
+    },
+    "hits": [
+      "csv",
+      "json"
+    ],
+    "gaps": [],
+    "published": null,
+    "recovered": false,
+    "writes": 1,
+    "manifest_sha256": "2a33cac9cfa6bba6cb81b4f078e5584d82a04ae95817a154bc9cd4caaa7d470f"
+  },
+  {
+    "files": 8,
+    "delivered": true,
+    "calls": 4,
+    "tools": 3,
+    "input": 1094,
+    "output": 41,
+    "cached": 797,
+    "missing": [],
+    "decision_retries": 0,
+    "outcome": "done",
+    "case": "holdout",
+    "arm": "react",
+    "seconds": 3.127145,
+    "maintenance": 0,
+    "usage": [
+      {
+        "input": 206,
+        "output": 18,
+        "cached": 0,
+        "ms": 1281,
+        "purpose": "react"
+      },
+      {
+        "input": 260,
+        "output": 10,
+        "cached": 223,
+        "ms": 563,
+        "purpose": "react"
+      },
+      {
+        "input": 296,
+        "output": 10,
+        "cached": 269,
+        "ms": 530,
+        "purpose": "react"
+      },
+      {
+        "input": 332,
+        "output": 3,
+        "cached": 305,
+        "ms": 468,
+        "purpose": "react"
+      }
+    ],
+    "versions": {},
+    "hits": [],
+    "gaps": [],
+    "published": null,
+    "recovered": false,
+    "writes": 1,
+    "manifest_sha256": "2a33cac9cfa6bba6cb81b4f078e5584d82a04ae95817a154bc9cd4caaa7d470f"
+  },
+  {
+    "files": 8,
+    "delivered": true,
+    "calls": 9,
+    "tools": 3,
+    "input": 11326,
+    "output": 1828,
+    "cached": 5292,
+    "missing": [],
+    "decision_retries": 4,
+    "outcome": "done",
+    "case": "holdout",
+    "arm": "v5",
+    "seconds": 47.79372,
+    "maintenance": 0,
+    "usage": [
+      {
+        "input": 774,
+        "output": 417,
+        "cached": 0,
+        "ms": 11921,
+        "purpose": "boot_intake"
+      },
+      {
+        "input": 1400,
+        "output": 634,
+        "cached": 0,
+        "ms": 13500,
+        "purpose": "boot_update"
+      },
+      {
+        "input": 1066,
+        "output": 90,
+        "cached": 0,
+        "ms": 4093,
+        "purpose": "think"
+      },
+      {
+        "input": 1280,
+        "output": 94,
+        "cached": 1155,
+        "ms": 2155,
+        "purpose": "think"
+      },
+      {
+        "input": 1476,
+        "output": 94,
+        "cached": 1373,
+        "ms": 1952,
+        "purpose": "think"
+      },
+      {
+        "input": 1151,
+        "output": 112,
+        "cached": 0,
+        "ms": 3875,
+        "purpose": "think"
+      },
+      {
+        "input": 1387,
+        "output": 116,
+        "cached": 1262,
+        "ms": 2108,
+        "purpose": "think"
+      },
+      {
+        "input": 1605,
+        "output": 116,
+        "cached": 1502,
+        "ms": 2313,
+        "purpose": "think"
+      },
+      {
+        "input": 1187,
+        "output": 155,
+        "cached": 0,
+        "ms": 4921,
+        "purpose": "think"
+      }
+    ],
+    "versions": {},
+    "hits": [],
+    "gaps": [],
+    "published": null,
+    "recovered": false,
+    "writes": 1,
+    "manifest_sha256": "2a33cac9cfa6bba6cb81b4f078e5584d82a04ae95817a154bc9cd4caaa7d470f"
+  },
+  {
+    "files": 8,
+    "delivered": true,
+    "calls": 2,
+    "tools": 3,
+    "input": 1322,
+    "output": 28,
+    "cached": 395,
+    "missing": [],
+    "decision_retries": 0,
+    "outcome": "done",
+    "case": "holdout",
+    "arm": "frozen",
+    "seconds": 3.917635,
+    "maintenance": 0,
+    "usage": [
+      {
+        "input": 382,
+        "output": 14,
+        "cached": 0,
+        "ms": 1436,
+        "purpose": "v6_goal"
+      },
+      {
+        "input": 940,
+        "output": 14,
+        "cached": 395,
+        "ms": 2188,
+        "purpose": "v6_goal"
+      }
+    ],
+    "versions": {},
+    "hits": [],
+    "gaps": [
+      "csv",
+      "json"
+    ],
+    "published": null,
+    "recovered": false,
+    "writes": 1,
+    "manifest_sha256": "2a33cac9cfa6bba6cb81b4f078e5584d82a04ae95817a154bc9cd4caaa7d470f"
+  },
+  {
+    "files": 60,
+    "delivered": true,
+    "calls": 6,
+    "tools": 5,
+    "input": 2114,
+    "output": 87,
+    "cached": 1741,
+    "missing": [],
+    "decision_retries": 0,
+    "outcome": "done",
+    "case": "long",
+    "arm": "react",
+    "seconds": 5.457168,
+    "maintenance": 0,
+    "usage": [
+      {
+        "input": 224,
+        "output": 44,
+        "cached": 0,
+        "ms": 2047,
+        "purpose": "react"
+      },
+      {
+        "input": 304,
+        "output": 10,
+        "cached": 267,
+        "ms": 484,
+        "purpose": "react"
+      },
+      {
+        "input": 341,
+        "output": 10,
+        "cached": 313,
+        "ms": 563,
+        "purpose": "react"
+      },
+      {
+        "input": 378,
+        "output": 10,
+        "cached": 350,
+        "ms": 547,
+        "purpose": "react"
+      },
+      {
+        "input": 415,
+        "output": 10,
+        "cached": 387,
+        "ms": 561,
+        "purpose": "react"
+      },
+      {
+        "input": 452,
+        "output": 3,
+        "cached": 424,
+        "ms": 375,
+        "purpose": "react"
+      }
+    ],
+    "versions": {},
+    "hits": [],
+    "gaps": [],
+    "published": null,
+    "recovered": true,
+    "writes": 1,
+    "manifest_sha256": "27238164e58afb07feeb9b61fd386553e3332be78edaf904088e6203aff047d6"
+  },
+  {
+    "files": 60,
+    "delivered": true,
+    "calls": 17,
+    "tools": 5,
+    "input": 21117,
+    "output": 2730,
+    "cached": 12886,
+    "missing": [],
+    "decision_retries": 8,
+    "outcome": "done",
+    "case": "long",
+    "arm": "v5",
+    "seconds": 67.854565,
+    "maintenance": 0,
+    "usage": [
+      {
+        "input": 780,
+        "output": 275,
+        "cached": 0,
+        "ms": 8155,
+        "purpose": "boot_intake"
+      },
+      {
+        "input": 1087,
+        "output": 275,
+        "cached": 1054,
+        "ms": 4750,
+        "purpose": "boot_intake"
+      },
+      {
+        "input": 959,
+        "output": 446,
+        "cached": 0,
+        "ms": 10188,
+        "purpose": "boot_update"
+      },
+      {
+        "input": 1437,
+        "output": 299,
+        "cached": 1404,
+        "ms": 5109,
+        "purpose": "boot_update"
+      },
+      {
+        "input": 999,
+        "output": 80,
+        "cached": 0,
+        "ms": 3827,
+        "purpose": "think"
+      },
+      {
+        "input": 1203,
+        "output": 84,
+        "cached": 1078,
+        "ms": 2375,
+        "purpose": "think"
+      },
+      {
+        "input": 1389,
+        "output": 84,
+        "cached": 1286,
+        "ms": 1952,
+        "purpose": "think"
+      },
+      {
+        "input": 1079,
+        "output": 101,
+        "cached": 0,
+        "ms": 4093,
+        "purpose": "think"
+      },
+      {
+        "input": 1304,
+        "output": 105,
+        "cached": 1179,
+        "ms": 2172,
+        "purpose": "think"
+      },
+      {
+        "input": 1511,
+        "output": 105,
+        "cached": 1408,
+        "ms": 2235,
+        "purpose": "think"
+      },
+      {
+        "input": 1115,
+        "output": 111,
+        "cached": 0,
+        "ms": 3734,
+        "purpose": "think"
+      },
+      {
+        "input": 1350,
+        "output": 115,
+        "cached": 1225,
+        "ms": 2109,
+        "purpose": "think"
+      },
+      {
+        "input": 1567,
+        "output": 115,
+        "cached": 1464,
+        "ms": 2109,
+        "purpose": "think"
+      },
+      {
+        "input": 1145,
+        "output": 124,
+        "cached": 0,
+        "ms": 3952,
+        "purpose": "think"
+      },
+      {
+        "input": 1393,
+        "output": 128,
+        "cached": 1268,
+        "ms": 2218,
+        "purpose": "think"
+      },
+      {
+        "input": 1623,
+        "output": 128,
+        "cached": 1520,
+        "ms": 2452,
+        "purpose": "think"
+      },
+      {
+        "input": 1176,
+        "output": 155,
+        "cached": 0,
+        "ms": 4375,
+        "purpose": "think"
+      }
+    ],
+    "versions": {},
+    "hits": [],
+    "gaps": [],
+    "published": null,
+    "recovered": true,
+    "writes": 1,
+    "manifest_sha256": "27238164e58afb07feeb9b61fd386553e3332be78edaf904088e6203aff047d6"
+  },
+  {
+    "files": 60,
+    "delivered": true,
+    "calls": 4,
+    "tools": 5,
+    "input": 10996,
+    "output": 56,
+    "cached": 5945,
+    "missing": [],
+    "decision_retries": 0,
+    "outcome": "done",
+    "case": "long",
+    "arm": "frozen",
+    "seconds": 11.249562,
+    "maintenance": 0,
+    "usage": [
+      {
+        "input": 401,
+        "output": 14,
+        "cached": 0,
+        "ms": 1264,
+        "purpose": "v6_goal"
+      },
+      {
+        "input": 1963,
+        "output": 14,
+        "cached": 414,
+        "ms": 2811,
+        "purpose": "v6_goal"
+      },
+      {
+        "input": 3542,
+        "output": 14,
+        "cached": 1976,
+        "ms": 3343,
+        "purpose": "v6_goal"
+      },
+      {
+        "input": 5090,
+        "output": 14,
+        "cached": 3555,
+        "ms": 2859,
+        "purpose": "v6_goal"
+      }
+    ],
+    "versions": {},
+    "hits": [],
+    "gaps": [
+      "bin",
+      "csv",
+      "json",
+      "txt"
+    ],
+    "published": null,
+    "recovered": true,
+    "writes": 1,
+    "manifest_sha256": "27238164e58afb07feeb9b61fd386553e3332be78edaf904088e6203aff047d6"
+  },
+  {
+    "files": 60,
+    "delivered": true,
+    "calls": 1,
+    "tools": 5,
+    "input": 4854,
+    "output": 16,
+    "cached": 0,
+    "missing": [],
+    "decision_retries": 0,
+    "outcome": "done",
+    "case": "long",
+    "arm": "learn",
+    "seconds": 6.518451,
+    "maintenance": 0,
+    "usage": [
+      {
+        "input": 4854,
+        "output": 16,
+        "cached": 0,
+        "ms": 5640,
+        "purpose": "v6_goal"
+      }
+    ],
+    "versions": {
+      "json": 2,
+      "csv": 2,
+      "txt": 2
+    },
+    "hits": [
+      "csv",
+      "json",
+      "txt"
+    ],
+    "gaps": [
+      "bin"
+    ],
+    "published": null,
+    "recovered": true,
+    "writes": 1,
+    "manifest_sha256": "27238164e58afb07feeb9b61fd386553e3332be78edaf904088e6203aff047d6"
+  }
+]

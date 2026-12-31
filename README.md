@@ -54,6 +54,21 @@ then finishes with simulated receipts. Local state is under runs/v6. No model,
 API key or sibling repository is needed. For runtime only, install with
 `python -m pip install .` in a fresh virtual environment.
 
+## M5 results · 实测与复现
+
+[Four-arm results and limitations](benchmarks/m5/README.md) ·
+[Reproduction guide](benchmarks/m5/REPRODUCE.md) ·
+[Sanitized measurements](benchmarks/m5/local-01.json)
+
+In one five-case local inventory run, both V6 arms delivered all five tasks.
+Keeping verified assets reduced calls from 13 to 4 and total tokens from 17,093
+to 6,979. ReAct used fewer tokens than Learn on the long case. Recalculate
+from the repository root without an endpoint or installed dependencies:
+
+~~~sh
+python scripts/m5_public.py benchmarks/m5/local-01.json
+~~~
+
 ## Optional live M5 benchmark
 
 Running scripts/m5.py sends prompts and synthetic data to the configured service
