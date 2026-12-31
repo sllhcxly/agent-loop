@@ -18,6 +18,11 @@ a recovery flag and successful runs for one write. A public summary cannot
 prove that a particular server generated a response. The separate full audit
 requires the raw run directory.
 
+[DeepSeek Flash comparison and receipt ablation](FLASH.md) · [Public data](flash-01.json)
+
+The 60-file Learn run used 3,847 tokens with full receipts and 743 with compact
+receipts. Both recovered one interrupted write. Latency increased in this pair.
+
 ## Repeat live with your own local endpoint
 
 Start a compatible chat-completions server before running. Set the base URL

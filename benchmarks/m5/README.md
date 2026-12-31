@@ -7,6 +7,11 @@
 delivered 5/5. This is a single ordered run of a fixed task family. No blind
 generalization or statistical speedup claim is intended.
 
+[DeepSeek Flash comparison and receipt ablation](FLASH.md) · [Public data](flash-01.json)
+
+The 60-file Learn run used 3,847 tokens with full receipts and 743 with compact
+receipts. Both recovered one interrupted write. Latency increased in this pair.
+
 ## One measured run
 
 Five paired scenarios per arm, one observation per cell. The host produced

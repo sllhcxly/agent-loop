@@ -30,8 +30,8 @@ ARMS = ["react", "v5", "frozen", "learn"]
 
 
 class Meter:
-    def __init__(self, root):
-        self.client = HttpLLMClient(CFG)
+    def __init__(self, root, client=None):
+        self.client = client if client is not None else HttpLLMClient(CFG)
         self.rows = []
         self.root = root
         self.start = perf_counter()
@@ -121,7 +121,7 @@ class Driver:
                     logical_id="inventory:create", asset=ops.WRITE, content=manifest(rows)))
 
 
-def trial(root, case, arm):
+def trial(root, case, arm, *, client=None):
     suffixes, count = CASES[case]
     groups = {ext: [f"f{i}.{ext}" for i in range(count)] for ext in suffixes.split()}
     checks = list(groups) + ["output"]
@@ -137,7 +137,7 @@ def trial(root, case, arm):
             data = (case + "/" + name).encode()
             (folder / name).write_bytes(data)
             expected[name] = dict(bytes=len(data), sha256=hashlib.sha256(data).hexdigest())
-    meter = Meter(s.store.root)
+    meter = Meter(s.store.root, client)
     row = dict(case=case, arm=arm, files=len(expected), ok=False, maintenance=0,
                binding_protocol="host-pinned-v1")
     print(ident, flush=True)

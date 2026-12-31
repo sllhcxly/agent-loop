@@ -14,8 +14,13 @@ def require(condition, message):
         raise ValueError(message)
 
 
-def expected_order():
-    return [(case, arm) for i, case in enumerate(CASES) for arm in ARMS[i:] + ARMS[:i]]
+def expected_order(arms=ARMS):
+    return [
+        (case, arm)
+        for i, case in enumerate(CASES)
+        for arm in ARMS[i:] + ARMS[:i]
+        if arm in arms
+    ]
 
 
 def manifest_hash(case):
@@ -41,11 +46,11 @@ def usage(call):
     return record
 
 
-def export(root, model):
+def export(root, model, arms=ARMS):
     result = []
     raw = lines(root / "results.jsonl")
     require(
-        [(r["case"], r["arm"]) for r in raw] == expected_order(),
+        [(r["case"], r["arm"]) for r in raw] == expected_order(arms),
         "expected one complete rotated run",
     )
     for r in raw:
@@ -108,14 +113,14 @@ def export(root, model):
                 (folder / state["task"]["delivery"]).read_bytes()
             ).hexdigest()
         result.append(row)
-    validate(result)
+    validate(result, arms)
     return result
 
 
-def validate(rows):
+def validate(rows, arms=ARMS):
     """Public data can check accounting and output digests. A full audit needs the run directory."""
     require(
-        [(r["case"], r["arm"]) for r in rows] == expected_order(),
+        [(r["case"], r["arm"]) for r in rows] == expected_order(arms),
         "missing, duplicate or reordered trials",
     )
     allowed = set(

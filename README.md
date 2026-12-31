@@ -69,6 +69,11 @@ from the repository root without an endpoint or installed dependencies:
 python scripts/m5_public.py benchmarks/m5/local-01.json
 ~~~
 
+[DeepSeek Flash comparison and receipt ablation](benchmarks/m5/FLASH.md) · [Public data](benchmarks/m5/flash-01.json)
+
+The 60-file Learn run used 3,847 tokens with full receipts and 743 with compact
+receipts. Both recovered one interrupted write. Latency increased in this pair.
+
 ## Optional live M5 benchmark
 
 Running scripts/m5.py sends prompts and synthetic data to the configured service

@@ -1,0 +1,1582 @@
+{
+  "full": {
+    "rows": [
+      {
+        "files": 2,
+        "delivered": true,
+        "calls": 4,
+        "tools": 3,
+        "input": 950,
+        "output": 24,
+        "cached": 128,
+        "missing": [],
+        "decision_retries": 0,
+        "outcome": "done",
+        "case": "first",
+        "arm": "react",
+        "seconds": 1.902678,
+        "maintenance": 0,
+        "usage": [
+          {
+            "input": 195,
+            "output": 9,
+            "cached": 0,
+            "ms": 406,
+            "purpose": "react",
+            "beijing_minute": "2026-12-31 13:10",
+            "projected": 0
+          },
+          {
+            "input": 222,
+            "output": 9,
+            "cached": 0,
+            "ms": 422,
+            "purpose": "react",
+            "beijing_minute": "2026-12-31 13:10",
+            "projected": 0
+          },
+          {
+            "input": 249,
+            "output": 2,
+            "cached": 0,
+            "ms": 484,
+            "purpose": "react",
+            "beijing_minute": "2026-12-31 13:10",
+            "projected": 0
+          },
+          {
+            "input": 284,
+            "output": 4,
+            "cached": 128,
+            "ms": 422,
+            "purpose": "react",
+            "beijing_minute": "2026-12-31 13:10",
+            "projected": 0
+          }
+        ],
+        "versions": {},
+        "hits": [],
+        "gaps": [],
+        "published": null,
+        "recovered": false,
+        "writes": 1,
+        "manifest_sha256": "9827bd7587277131bee435d252cc1c32b1944b40cfe4594e023b50a75468301d"
+      },
+      {
+        "files": 2,
+        "delivered": true,
+        "calls": 4,
+        "tools": 3,
+        "input": 4397,
+        "output": 1156,
+        "cached": 2048,
+        "missing": [],
+        "decision_retries": 0,
+        "outcome": "done",
+        "case": "first",
+        "arm": "v5",
+        "seconds": 6.923791,
+        "maintenance": 0,
+        "usage": [
+          {
+            "input": 742,
+            "output": 785,
+            "cached": 0,
+            "ms": 3016,
+            "purpose": "boot_intake",
+            "beijing_minute": "2026-12-31 13:10",
+            "projected": 0
+          },
+          {
+            "input": 1149,
+            "output": 118,
+            "cached": 0,
+            "ms": 1171,
+            "purpose": "think",
+            "beijing_minute": "2026-12-31 13:10",
+            "projected": 0
+          },
+          {
+            "input": 1237,
+            "output": 127,
+            "cached": 1024,
+            "ms": 875,
+            "purpose": "think",
+            "beijing_minute": "2026-12-31 13:10",
+            "projected": 0
+          },
+          {
+            "input": 1269,
+            "output": 126,
+            "cached": 1024,
+            "ms": 1359,
+            "purpose": "think",
+            "beijing_minute": "2026-12-31 13:10",
+            "projected": 0
+          }
+        ],
+        "versions": {},
+        "hits": [],
+        "gaps": [],
+        "published": null,
+        "recovered": false,
+        "writes": 1,
+        "manifest_sha256": "9827bd7587277131bee435d252cc1c32b1944b40cfe4594e023b50a75468301d"
+      },
+      {
+        "files": 2,
+        "delivered": true,
+        "calls": 2,
+        "tools": 3,
+        "input": 982,
+        "output": 36,
+        "cached": 256,
+        "missing": [],
+        "decision_retries": 0,
+        "outcome": "done",
+        "case": "first",
+        "arm": "frozen",
+        "seconds": 1.488252,
+        "maintenance": 0,
+        "usage": [
+          {
+            "input": 365,
+            "output": 18,
+            "cached": 0,
+            "ms": 500,
+            "purpose": "v6_goal",
+            "beijing_minute": "2026-12-31 13:10",
+            "projected": 0
+          },
+          {
+            "input": 617,
+            "output": 18,
+            "cached": 256,
+            "ms": 750,
+            "purpose": "v6_goal",
+            "beijing_minute": "2026-12-31 13:10",
+            "projected": 0
+          }
+        ],
+        "versions": {},
+        "hits": [],
+        "gaps": [
+          "csv",
+          "txt"
+        ],
+        "published": null,
+        "recovered": false,
+        "writes": 1,
+        "manifest_sha256": "9827bd7587277131bee435d252cc1c32b1944b40cfe4594e023b50a75468301d",
+        "ledger_digest": "7754e22a3e23fd7af3366579924febf1d8881b4585639b9cf5a3426a0a33aa64"
+      },
+      {
+        "files": 2,
+        "delivered": true,
+        "calls": 2,
+        "tools": 3,
+        "input": 984,
+        "output": 36,
+        "cached": 384,
+        "missing": [],
+        "decision_retries": 0,
+        "outcome": "done",
+        "case": "first",
+        "arm": "learn",
+        "seconds": 1.235058,
+        "maintenance": 0.134206,
+        "usage": [
+          {
+            "input": 365,
+            "output": 18,
+            "cached": 128,
+            "ms": 484,
+            "purpose": "v6_goal",
+            "beijing_minute": "2026-12-31 13:10",
+            "projected": 0
+          },
+          {
+            "input": 619,
+            "output": 18,
+            "cached": 256,
+            "ms": 452,
+            "purpose": "v6_goal",
+            "beijing_minute": "2026-12-31 13:10",
+            "projected": 0
+          }
+        ],
+        "versions": {},
+        "hits": [],
+        "gaps": [
+          "csv",
+          "txt"
+        ],
+        "published": 1,
+        "recovered": false,
+        "writes": 1,
+        "manifest_sha256": "9827bd7587277131bee435d252cc1c32b1944b40cfe4594e023b50a75468301d",
+        "ledger_digest": "48e6da28b0d3d5e01bb01baeec84a70c45810fc52f96d28f7ff75a7dd3c5ab42"
+      },
+      {
+        "files": 6,
+        "delivered": true,
+        "calls": 4,
+        "tools": 3,
+        "input": 4710,
+        "output": 1195,
+        "cached": 3200,
+        "missing": [],
+        "decision_retries": 0,
+        "outcome": "done",
+        "case": "repeat",
+        "arm": "v5",
+        "seconds": 6.414101,
+        "maintenance": 0,
+        "usage": [
+          {
+            "input": 742,
+            "output": 846,
+            "cached": 512,
+            "ms": 3078,
+            "purpose": "boot_intake",
+            "beijing_minute": "2026-12-31 13:10",
+            "projected": 0
+          },
+          {
+            "input": 1252,
+            "output": 102,
+            "cached": 384,
+            "ms": 843,
+            "purpose": "think",
+            "beijing_minute": "2026-12-31 13:10",
+            "projected": 0
+          },
+          {
+            "input": 1340,
+            "output": 124,
+            "cached": 1152,
+            "ms": 1031,
+            "purpose": "think",
+            "beijing_minute": "2026-12-31 13:10",
+            "projected": 0
+          },
+          {
+            "input": 1376,
+            "output": 123,
+            "cached": 1152,
+            "ms": 890,
+            "purpose": "think",
+            "beijing_minute": "2026-12-31 13:10",
+            "projected": 0
+          }
+        ],
+        "versions": {},
+        "hits": [],
+        "gaps": [],
+        "published": null,
+        "recovered": false,
+        "writes": 1,
+        "manifest_sha256": "e91af54548b213901c46ac643b1144fcba1f481a6450df62037628572ca84350"
+      },
+      {
+        "files": 6,
+        "delivered": true,
+        "calls": 2,
+        "tools": 3,
+        "input": 1120,
+        "output": 36,
+        "cached": 384,
+        "missing": [],
+        "decision_retries": 0,
+        "outcome": "done",
+        "case": "repeat",
+        "arm": "frozen",
+        "seconds": 1.178125,
+        "maintenance": 0,
+        "usage": [
+          {
+            "input": 365,
+            "output": 18,
+            "cached": 128,
+            "ms": 452,
+            "purpose": "v6_goal",
+            "beijing_minute": "2026-12-31 13:10",
+            "projected": 0
+          },
+          {
+            "input": 755,
+            "output": 18,
+            "cached": 256,
+            "ms": 485,
+            "purpose": "v6_goal",
+            "beijing_minute": "2026-12-31 13:10",
+            "projected": 0
+          }
+        ],
+        "versions": {},
+        "hits": [],
+        "gaps": [
+          "csv",
+          "txt"
+        ],
+        "published": null,
+        "recovered": false,
+        "writes": 1,
+        "manifest_sha256": "e91af54548b213901c46ac643b1144fcba1f481a6450df62037628572ca84350",
+        "ledger_digest": "1d07718c16346772a13eff207a8369a638d9e2282c2f7a5c0aeaa8f55ca3e59a"
+      },
+      {
+        "files": 6,
+        "delivered": true,
+        "calls": 0,
+        "tools": 3,
+        "input": 0,
+        "output": 0,
+        "cached": 0,
+        "missing": [],
+        "decision_retries": 0,
+        "outcome": "done",
+        "case": "repeat",
+        "arm": "learn",
+        "seconds": 0.1879,
+        "maintenance": 0.009052,
+        "usage": [],
+        "versions": {
+          "txt": 1,
+          "csv": 1
+        },
+        "hits": [
+          "csv",
+          "txt"
+        ],
+        "gaps": [],
+        "published": 1,
+        "recovered": false,
+        "writes": 1,
+        "manifest_sha256": "e91af54548b213901c46ac643b1144fcba1f481a6450df62037628572ca84350",
+        "ledger_digest": "f599ec86912b2282fd4a4e2e33e023a2fa4e9b918e303ea158645fd7e7c99f49"
+      },
+      {
+        "files": 6,
+        "delivered": true,
+        "calls": 3,
+        "tools": 3,
+        "input": 666,
+        "output": 22,
+        "cached": 0,
+        "missing": [],
+        "decision_retries": 0,
+        "outcome": "done",
+        "case": "repeat",
+        "arm": "react",
+        "seconds": 1.628287,
+        "maintenance": 0,
+        "usage": [
+          {
+            "input": 195,
+            "output": 9,
+            "cached": 0,
+            "ms": 500,
+            "purpose": "react",
+            "beijing_minute": "2026-12-31 13:10",
+            "projected": 0
+          },
+          {
+            "input": 222,
+            "output": 9,
+            "cached": 0,
+            "ms": 484,
+            "purpose": "react",
+            "beijing_minute": "2026-12-31 13:10",
+            "projected": 0
+          },
+          {
+            "input": 249,
+            "output": 4,
+            "cached": 0,
+            "ms": 452,
+            "purpose": "react",
+            "beijing_minute": "2026-12-31 13:10",
+            "projected": 0
+          }
+        ],
+        "versions": {},
+        "hits": [],
+        "gaps": [],
+        "published": null,
+        "recovered": false,
+        "writes": 1,
+        "manifest_sha256": "e91af54548b213901c46ac643b1144fcba1f481a6450df62037628572ca84350"
+      },
+      {
+        "files": 6,
+        "delivered": true,
+        "calls": 3,
+        "tools": 4,
+        "input": 2087,
+        "output": 54,
+        "cached": 1024,
+        "missing": [],
+        "decision_retries": 0,
+        "outcome": "done",
+        "case": "variant",
+        "arm": "frozen",
+        "seconds": 2.056547,
+        "maintenance": 0,
+        "usage": [
+          {
+            "input": 374,
+            "output": 18,
+            "cached": 0,
+            "ms": 406,
+            "purpose": "v6_goal",
+            "beijing_minute": "2026-12-31 13:10",
+            "projected": 0
+          },
+          {
+            "input": 694,
+            "output": 18,
+            "cached": 384,
+            "ms": 672,
+            "purpose": "v6_goal",
+            "beijing_minute": "2026-12-31 13:10",
+            "projected": 0
+          },
+          {
+            "input": 1019,
+            "output": 18,
+            "cached": 640,
+            "ms": 780,
+            "purpose": "v6_goal",
+            "beijing_minute": "2026-12-31 13:10",
+            "projected": 0
+          }
+        ],
+        "versions": {},
+        "hits": [],
+        "gaps": [
+          "csv",
+          "json",
+          "txt"
+        ],
+        "published": null,
+        "recovered": false,
+        "writes": 1,
+        "manifest_sha256": "dd1b56e2124cfbdba4d9fa41737b913ef88eadad6274073d17c95676bba86ba6",
+        "ledger_digest": "32b3b93870f0edefcfd889062ba6c5531073cbe75ce044ac23631bed4c5704fe"
+      },
+      {
+        "files": 6,
+        "delivered": true,
+        "calls": 1,
+        "tools": 4,
+        "input": 878,
+        "output": 18,
+        "cached": 256,
+        "missing": [],
+        "decision_retries": 0,
+        "outcome": "done",
+        "case": "variant",
+        "arm": "learn",
+        "seconds": 0.823346,
+        "maintenance": 0.13388,
+        "usage": [
+          {
+            "input": 878,
+            "output": 18,
+            "cached": 256,
+            "ms": 515,
+            "purpose": "v6_goal",
+            "beijing_minute": "2026-12-31 13:10",
+            "projected": 0
+          }
+        ],
+        "versions": {
+          "txt": 1,
+          "csv": 1
+        },
+        "hits": [
+          "csv",
+          "txt"
+        ],
+        "gaps": [
+          "json"
+        ],
+        "published": 2,
+        "recovered": false,
+        "writes": 1,
+        "manifest_sha256": "dd1b56e2124cfbdba4d9fa41737b913ef88eadad6274073d17c95676bba86ba6",
+        "ledger_digest": "e8d7558012f5191b842769c10f801dab98ae9556f7b75c6e7f11d84457e0cd9c"
+      },
+      {
+        "files": 6,
+        "delivered": true,
+        "calls": 4,
+        "tools": 4,
+        "input": 984,
+        "output": 34,
+        "cached": 128,
+        "missing": [],
+        "decision_retries": 0,
+        "outcome": "done",
+        "case": "variant",
+        "arm": "react",
+        "seconds": 2.215324,
+        "maintenance": 0,
+        "usage": [
+          {
+            "input": 204,
+            "output": 10,
+            "cached": 0,
+            "ms": 655,
+            "purpose": "react",
+            "beijing_minute": "2026-12-31 13:10",
+            "projected": 0
+          },
+          {
+            "input": 232,
+            "output": 10,
+            "cached": 0,
+            "ms": 438,
+            "purpose": "react",
+            "beijing_minute": "2026-12-31 13:10",
+            "projected": 0
+          },
+          {
+            "input": 260,
+            "output": 10,
+            "cached": 0,
+            "ms": 484,
+            "purpose": "react",
+            "beijing_minute": "2026-12-31 13:10",
+            "projected": 0
+          },
+          {
+            "input": 288,
+            "output": 4,
+            "cached": 128,
+            "ms": 436,
+            "purpose": "react",
+            "beijing_minute": "2026-12-31 13:10",
+            "projected": 0
+          }
+        ],
+        "versions": {},
+        "hits": [],
+        "gaps": [],
+        "published": null,
+        "recovered": false,
+        "writes": 1,
+        "manifest_sha256": "dd1b56e2124cfbdba4d9fa41737b913ef88eadad6274073d17c95676bba86ba6"
+      },
+      {
+        "files": 6,
+        "delivered": true,
+        "calls": 5,
+        "tools": 4,
+        "input": 5754,
+        "output": 1477,
+        "cached": 3968,
+        "missing": [],
+        "decision_retries": 0,
+        "outcome": "done",
+        "case": "variant",
+        "arm": "v5",
+        "seconds": 8.513913,
+        "maintenance": 0,
+        "usage": [
+          {
+            "input": 745,
+            "output": 959,
+            "cached": 512,
+            "ms": 3813,
+            "purpose": "boot_intake",
+            "beijing_minute": "2026-12-31 13:10",
+            "projected": 0
+          },
+          {
+            "input": 1166,
+            "output": 121,
+            "cached": 256,
+            "ms": 1000,
+            "purpose": "think",
+            "beijing_minute": "2026-12-31 13:11",
+            "projected": 0
+          },
+          {
+            "input": 1252,
+            "output": 118,
+            "cached": 1024,
+            "ms": 1218,
+            "purpose": "think",
+            "beijing_minute": "2026-12-31 13:11",
+            "projected": 0
+          },
+          {
+            "input": 1279,
+            "output": 150,
+            "cached": 1024,
+            "ms": 938,
+            "purpose": "think",
+            "beijing_minute": "2026-12-31 13:11",
+            "projected": 0
+          },
+          {
+            "input": 1312,
+            "output": 129,
+            "cached": 1152,
+            "ms": 890,
+            "purpose": "think",
+            "beijing_minute": "2026-12-31 13:11",
+            "projected": 0
+          }
+        ],
+        "versions": {},
+        "hits": [],
+        "gaps": [],
+        "published": null,
+        "recovered": false,
+        "writes": 1,
+        "manifest_sha256": "dd1b56e2124cfbdba4d9fa41737b913ef88eadad6274073d17c95676bba86ba6"
+      },
+      {
+        "files": 8,
+        "delivered": true,
+        "calls": 0,
+        "tools": 3,
+        "input": 0,
+        "output": 0,
+        "cached": 0,
+        "missing": [],
+        "decision_retries": 0,
+        "outcome": "done",
+        "case": "holdout",
+        "arm": "learn",
+        "seconds": 0.174384,
+        "maintenance": 0,
+        "usage": [],
+        "versions": {
+          "csv": 2,
+          "json": 2
+        },
+        "hits": [
+          "csv",
+          "json"
+        ],
+        "gaps": [],
+        "published": null,
+        "recovered": false,
+        "writes": 1,
+        "manifest_sha256": "2a33cac9cfa6bba6cb81b4f078e5584d82a04ae95817a154bc9cd4caaa7d470f",
+        "ledger_digest": "ed45ae69664a14f791e790d42290ad148e01b893e8057c40dc00a3a2c799e2de"
+      },
+      {
+        "files": 8,
+        "delivered": true,
+        "calls": 4,
+        "tools": 3,
+        "input": 950,
+        "output": 24,
+        "cached": 128,
+        "missing": [],
+        "decision_retries": 0,
+        "outcome": "done",
+        "case": "holdout",
+        "arm": "react",
+        "seconds": 2.327517,
+        "maintenance": 0,
+        "usage": [
+          {
+            "input": 195,
+            "output": 9,
+            "cached": 0,
+            "ms": 500,
+            "purpose": "react",
+            "beijing_minute": "2026-12-31 13:11",
+            "projected": 0
+          },
+          {
+            "input": 222,
+            "output": 9,
+            "cached": 0,
+            "ms": 828,
+            "purpose": "react",
+            "beijing_minute": "2026-12-31 13:11",
+            "projected": 0
+          },
+          {
+            "input": 249,
+            "output": 2,
+            "cached": 0,
+            "ms": 359,
+            "purpose": "react",
+            "beijing_minute": "2026-12-31 13:11",
+            "projected": 0
+          },
+          {
+            "input": 284,
+            "output": 4,
+            "cached": 128,
+            "ms": 406,
+            "purpose": "react",
+            "beijing_minute": "2026-12-31 13:11",
+            "projected": 0
+          }
+        ],
+        "versions": {},
+        "hits": [],
+        "gaps": [],
+        "published": null,
+        "recovered": false,
+        "writes": 1,
+        "manifest_sha256": "2a33cac9cfa6bba6cb81b4f078e5584d82a04ae95817a154bc9cd4caaa7d470f"
+      },
+      {
+        "files": 8,
+        "delivered": true,
+        "calls": 4,
+        "tools": 3,
+        "input": 4453,
+        "output": 935,
+        "cached": 2944,
+        "missing": [],
+        "decision_retries": 0,
+        "outcome": "done",
+        "case": "holdout",
+        "arm": "v5",
+        "seconds": 6.282031,
+        "maintenance": 0,
+        "usage": [
+          {
+            "input": 742,
+            "output": 579,
+            "cached": 512,
+            "ms": 2625,
+            "purpose": "boot_intake",
+            "beijing_minute": "2026-12-31 13:11",
+            "projected": 0
+          },
+          {
+            "input": 1167,
+            "output": 115,
+            "cached": 256,
+            "ms": 875,
+            "purpose": "think",
+            "beijing_minute": "2026-12-31 13:11",
+            "projected": 0
+          },
+          {
+            "input": 1255,
+            "output": 124,
+            "cached": 1024,
+            "ms": 859,
+            "purpose": "think",
+            "beijing_minute": "2026-12-31 13:11",
+            "projected": 0
+          },
+          {
+            "input": 1289,
+            "output": 117,
+            "cached": 1152,
+            "ms": 1265,
+            "purpose": "think",
+            "beijing_minute": "2026-12-31 13:11",
+            "projected": 0
+          }
+        ],
+        "versions": {},
+        "hits": [],
+        "gaps": [],
+        "published": null,
+        "recovered": false,
+        "writes": 1,
+        "manifest_sha256": "2a33cac9cfa6bba6cb81b4f078e5584d82a04ae95817a154bc9cd4caaa7d470f"
+      },
+      {
+        "files": 8,
+        "delivered": true,
+        "calls": 2,
+        "tools": 3,
+        "input": 1177,
+        "output": 36,
+        "cached": 256,
+        "missing": [],
+        "decision_retries": 0,
+        "outcome": "done",
+        "case": "holdout",
+        "arm": "frozen",
+        "seconds": 1.351682,
+        "maintenance": 0,
+        "usage": [
+          {
+            "input": 365,
+            "output": 18,
+            "cached": 0,
+            "ms": 375,
+            "purpose": "v6_goal",
+            "beijing_minute": "2026-12-31 13:11",
+            "projected": 0
+          },
+          {
+            "input": 812,
+            "output": 18,
+            "cached": 256,
+            "ms": 750,
+            "purpose": "v6_goal",
+            "beijing_minute": "2026-12-31 13:11",
+            "projected": 0
+          }
+        ],
+        "versions": {},
+        "hits": [],
+        "gaps": [
+          "csv",
+          "json"
+        ],
+        "published": null,
+        "recovered": false,
+        "writes": 1,
+        "manifest_sha256": "2a33cac9cfa6bba6cb81b4f078e5584d82a04ae95817a154bc9cd4caaa7d470f",
+        "ledger_digest": "3227ea03718d7d7d3086daeef2c0226a37227bd25d811ada433fb70de3e78795"
+      },
+      {
+        "files": 60,
+        "delivered": true,
+        "calls": 6,
+        "tools": 5,
+        "input": 1691,
+        "output": 42,
+        "cached": 512,
+        "missing": [],
+        "decision_retries": 0,
+        "outcome": "done",
+        "case": "long",
+        "arm": "react",
+        "seconds": 3.787999,
+        "maintenance": 0,
+        "usage": [
+          {
+            "input": 213,
+            "output": 9,
+            "cached": 0,
+            "ms": 421,
+            "purpose": "react",
+            "beijing_minute": "2026-12-31 13:11",
+            "projected": 0
+          },
+          {
+            "input": 240,
+            "output": 9,
+            "cached": 0,
+            "ms": 375,
+            "purpose": "react",
+            "beijing_minute": "2026-12-31 13:11",
+            "projected": 0
+          },
+          {
+            "input": 267,
+            "output": 9,
+            "cached": 128,
+            "ms": 640,
+            "purpose": "react",
+            "beijing_minute": "2026-12-31 13:11",
+            "projected": 0
+          },
+          {
+            "input": 294,
+            "output": 9,
+            "cached": 128,
+            "ms": 530,
+            "purpose": "react",
+            "beijing_minute": "2026-12-31 13:11",
+            "projected": 0
+          },
+          {
+            "input": 321,
+            "output": 2,
+            "cached": 128,
+            "ms": 483,
+            "purpose": "react",
+            "beijing_minute": "2026-12-31 13:11",
+            "projected": 0
+          },
+          {
+            "input": 356,
+            "output": 4,
+            "cached": 128,
+            "ms": 608,
+            "purpose": "react",
+            "beijing_minute": "2026-12-31 13:11",
+            "projected": 0
+          }
+        ],
+        "versions": {},
+        "hits": [],
+        "gaps": [],
+        "published": null,
+        "recovered": true,
+        "writes": 1,
+        "manifest_sha256": "27238164e58afb07feeb9b61fd386553e3332be78edaf904088e6203aff047d6"
+      },
+      {
+        "files": 60,
+        "delivered": true,
+        "calls": 6,
+        "tools": 5,
+        "input": 6967,
+        "output": 1304,
+        "cached": 4864,
+        "missing": [],
+        "decision_retries": 0,
+        "outcome": "done",
+        "case": "long",
+        "arm": "v5",
+        "seconds": 10.250223,
+        "maintenance": 0,
+        "usage": [
+          {
+            "input": 748,
+            "output": 729,
+            "cached": 512,
+            "ms": 4485,
+            "purpose": "boot_intake",
+            "beijing_minute": "2026-12-31 13:11",
+            "projected": 0
+          },
+          {
+            "input": 1144,
+            "output": 97,
+            "cached": 256,
+            "ms": 625,
+            "purpose": "think",
+            "beijing_minute": "2026-12-31 13:11",
+            "projected": 0
+          },
+          {
+            "input": 1228,
+            "output": 111,
+            "cached": 1024,
+            "ms": 734,
+            "purpose": "think",
+            "beijing_minute": "2026-12-31 13:11",
+            "projected": 0
+          },
+          {
+            "input": 1255,
+            "output": 117,
+            "cached": 1024,
+            "ms": 984,
+            "purpose": "think",
+            "beijing_minute": "2026-12-31 13:11",
+            "projected": 0
+          },
+          {
+            "input": 1280,
+            "output": 128,
+            "cached": 1024,
+            "ms": 750,
+            "purpose": "think",
+            "beijing_minute": "2026-12-31 13:11",
+            "projected": 0
+          },
+          {
+            "input": 1312,
+            "output": 122,
+            "cached": 1024,
+            "ms": 1343,
+            "purpose": "think",
+            "beijing_minute": "2026-12-31 13:11",
+            "projected": 0
+          }
+        ],
+        "versions": {},
+        "hits": [],
+        "gaps": [],
+        "published": null,
+        "recovered": true,
+        "writes": 1,
+        "manifest_sha256": "27238164e58afb07feeb9b61fd386553e3332be78edaf904088e6203aff047d6"
+      },
+      {
+        "files": 60,
+        "delivered": true,
+        "calls": 4,
+        "tools": 5,
+        "input": 8853,
+        "output": 72,
+        "cached": 4736,
+        "missing": [],
+        "decision_retries": 0,
+        "outcome": "done",
+        "case": "long",
+        "arm": "frozen",
+        "seconds": 3.19306,
+        "maintenance": 0,
+        "usage": [
+          {
+            "input": 383,
+            "output": 18,
+            "cached": 0,
+            "ms": 468,
+            "purpose": "v6_goal",
+            "beijing_minute": "2026-12-31 13:11",
+            "projected": 0
+          },
+          {
+            "input": 1603,
+            "output": 18,
+            "cached": 384,
+            "ms": 921,
+            "purpose": "v6_goal",
+            "beijing_minute": "2026-12-31 13:11",
+            "projected": 0
+          },
+          {
+            "input": 2824,
+            "output": 18,
+            "cached": 1536,
+            "ms": 531,
+            "purpose": "v6_goal",
+            "beijing_minute": "2026-12-31 13:11",
+            "projected": 0
+          },
+          {
+            "input": 4043,
+            "output": 18,
+            "cached": 2816,
+            "ms": 500,
+            "purpose": "v6_goal",
+            "beijing_minute": "2026-12-31 13:11",
+            "projected": 0
+          }
+        ],
+        "versions": {},
+        "hits": [],
+        "gaps": [
+          "bin",
+          "csv",
+          "json",
+          "txt"
+        ],
+        "published": null,
+        "recovered": true,
+        "writes": 1,
+        "manifest_sha256": "27238164e58afb07feeb9b61fd386553e3332be78edaf904088e6203aff047d6",
+        "ledger_digest": "19f95178e875d8ddd28b15f5949794e22c0100642d208f6c9f7e33d26923ae0b"
+      },
+      {
+        "files": 60,
+        "delivered": true,
+        "calls": 1,
+        "tools": 5,
+        "input": 3829,
+        "output": 18,
+        "cached": 256,
+        "missing": [],
+        "decision_retries": 0,
+        "outcome": "done",
+        "case": "long",
+        "arm": "learn",
+        "seconds": 1.159052,
+        "maintenance": 0,
+        "usage": [
+          {
+            "input": 3829,
+            "output": 18,
+            "cached": 256,
+            "ms": 438,
+            "purpose": "v6_goal",
+            "beijing_minute": "2026-12-31 13:11",
+            "projected": 0
+          }
+        ],
+        "versions": {
+          "txt": 2,
+          "json": 2,
+          "csv": 2
+        },
+        "hits": [
+          "csv",
+          "json",
+          "txt"
+        ],
+        "gaps": [
+          "bin"
+        ],
+        "published": null,
+        "recovered": true,
+        "writes": 1,
+        "manifest_sha256": "27238164e58afb07feeb9b61fd386553e3332be78edaf904088e6203aff047d6",
+        "ledger_digest": "d6a9578ddc7e7dd4e3646d0f991f770d9f7e7d44dd09c2a42feb4d39a9e12bcb"
+      }
+    ],
+    "observed_delta_cny": "0.00"
+  },
+  "compact": {
+    "rows": [
+      {
+        "files": 2,
+        "delivered": true,
+        "calls": 2,
+        "tools": 3,
+        "input": 914,
+        "output": 36,
+        "cached": 384,
+        "missing": [],
+        "decision_retries": 0,
+        "outcome": "done",
+        "case": "first",
+        "arm": "frozen",
+        "seconds": 1.206177,
+        "maintenance": 0,
+        "usage": [
+          {
+            "input": 365,
+            "output": 18,
+            "cached": 128,
+            "ms": 515,
+            "purpose": "v6_goal",
+            "beijing_minute": "2026-12-31 13:11",
+            "projected": 0
+          },
+          {
+            "input": 549,
+            "output": 18,
+            "cached": 256,
+            "ms": 468,
+            "purpose": "v6_goal",
+            "beijing_minute": "2026-12-31 13:11",
+            "projected": 1
+          }
+        ],
+        "versions": {},
+        "hits": [],
+        "gaps": [
+          "csv",
+          "txt"
+        ],
+        "published": null,
+        "recovered": false,
+        "writes": 1,
+        "manifest_sha256": "9827bd7587277131bee435d252cc1c32b1944b40cfe4594e023b50a75468301d",
+        "ledger_digest": "7754e22a3e23fd7af3366579924febf1d8881b4585639b9cf5a3426a0a33aa64"
+      },
+      {
+        "files": 2,
+        "delivered": true,
+        "calls": 2,
+        "tools": 3,
+        "input": 916,
+        "output": 36,
+        "cached": 384,
+        "missing": [],
+        "decision_retries": 0,
+        "outcome": "done",
+        "case": "first",
+        "arm": "learn",
+        "seconds": 1.419026,
+        "maintenance": 0.145871,
+        "usage": [
+          {
+            "input": 365,
+            "output": 18,
+            "cached": 128,
+            "ms": 515,
+            "purpose": "v6_goal",
+            "beijing_minute": "2026-12-31 13:12",
+            "projected": 0
+          },
+          {
+            "input": 551,
+            "output": 18,
+            "cached": 256,
+            "ms": 577,
+            "purpose": "v6_goal",
+            "beijing_minute": "2026-12-31 13:12",
+            "projected": 1
+          }
+        ],
+        "versions": {},
+        "hits": [],
+        "gaps": [
+          "csv",
+          "txt"
+        ],
+        "published": 1,
+        "recovered": false,
+        "writes": 1,
+        "manifest_sha256": "9827bd7587277131bee435d252cc1c32b1944b40cfe4594e023b50a75468301d",
+        "ledger_digest": "48e6da28b0d3d5e01bb01baeec84a70c45810fc52f96d28f7ff75a7dd3c5ab42"
+      },
+      {
+        "files": 6,
+        "delivered": true,
+        "calls": 2,
+        "tools": 3,
+        "input": 916,
+        "output": 36,
+        "cached": 384,
+        "missing": [],
+        "decision_retries": 0,
+        "outcome": "done",
+        "case": "repeat",
+        "arm": "frozen",
+        "seconds": 1.175371,
+        "maintenance": 0,
+        "usage": [
+          {
+            "input": 365,
+            "output": 18,
+            "cached": 128,
+            "ms": 577,
+            "purpose": "v6_goal",
+            "beijing_minute": "2026-12-31 13:12",
+            "projected": 0
+          },
+          {
+            "input": 551,
+            "output": 18,
+            "cached": 256,
+            "ms": 405,
+            "purpose": "v6_goal",
+            "beijing_minute": "2026-12-31 13:12",
+            "projected": 1
+          }
+        ],
+        "versions": {},
+        "hits": [],
+        "gaps": [
+          "csv",
+          "txt"
+        ],
+        "published": null,
+        "recovered": false,
+        "writes": 1,
+        "manifest_sha256": "e91af54548b213901c46ac643b1144fcba1f481a6450df62037628572ca84350",
+        "ledger_digest": "1d07718c16346772a13eff207a8369a638d9e2282c2f7a5c0aeaa8f55ca3e59a"
+      },
+      {
+        "files": 6,
+        "delivered": true,
+        "calls": 0,
+        "tools": 3,
+        "input": 0,
+        "output": 0,
+        "cached": 0,
+        "missing": [],
+        "decision_retries": 0,
+        "outcome": "done",
+        "case": "repeat",
+        "arm": "learn",
+        "seconds": 0.164406,
+        "maintenance": 0.00696,
+        "usage": [],
+        "versions": {
+          "txt": 1,
+          "csv": 1
+        },
+        "hits": [
+          "csv",
+          "txt"
+        ],
+        "gaps": [],
+        "published": 1,
+        "recovered": false,
+        "writes": 1,
+        "manifest_sha256": "e91af54548b213901c46ac643b1144fcba1f481a6450df62037628572ca84350",
+        "ledger_digest": "f599ec86912b2282fd4a4e2e33e023a2fa4e9b918e303ea158645fd7e7c99f49"
+      },
+      {
+        "files": 6,
+        "delivered": true,
+        "calls": 3,
+        "tools": 4,
+        "input": 1681,
+        "output": 54,
+        "cached": 1024,
+        "missing": [],
+        "decision_retries": 0,
+        "outcome": "done",
+        "case": "variant",
+        "arm": "frozen",
+        "seconds": 2.305027,
+        "maintenance": 0,
+        "usage": [
+          {
+            "input": 374,
+            "output": 18,
+            "cached": 128,
+            "ms": 484,
+            "purpose": "v6_goal",
+            "beijing_minute": "2026-12-31 13:12",
+            "projected": 0
+          },
+          {
+            "input": 560,
+            "output": 18,
+            "cached": 384,
+            "ms": 1140,
+            "purpose": "v6_goal",
+            "beijing_minute": "2026-12-31 13:12",
+            "projected": 1
+          },
+          {
+            "input": 747,
+            "output": 18,
+            "cached": 512,
+            "ms": 468,
+            "purpose": "v6_goal",
+            "beijing_minute": "2026-12-31 13:12",
+            "projected": 2
+          }
+        ],
+        "versions": {},
+        "hits": [],
+        "gaps": [
+          "csv",
+          "json",
+          "txt"
+        ],
+        "published": null,
+        "recovered": false,
+        "writes": 1,
+        "manifest_sha256": "dd1b56e2124cfbdba4d9fa41737b913ef88eadad6274073d17c95676bba86ba6",
+        "ledger_digest": "32b3b93870f0edefcfd889062ba6c5531073cbe75ce044ac23631bed4c5704fe"
+      },
+      {
+        "files": 6,
+        "delivered": true,
+        "calls": 1,
+        "tools": 4,
+        "input": 606,
+        "output": 18,
+        "cached": 256,
+        "missing": [],
+        "decision_retries": 0,
+        "outcome": "done",
+        "case": "variant",
+        "arm": "learn",
+        "seconds": 0.8348,
+        "maintenance": 0.17099,
+        "usage": [
+          {
+            "input": 606,
+            "output": 18,
+            "cached": 256,
+            "ms": 453,
+            "purpose": "v6_goal",
+            "beijing_minute": "2026-12-31 13:12",
+            "projected": 2
+          }
+        ],
+        "versions": {
+          "csv": 1,
+          "txt": 1
+        },
+        "hits": [
+          "csv",
+          "txt"
+        ],
+        "gaps": [
+          "json"
+        ],
+        "published": 2,
+        "recovered": false,
+        "writes": 1,
+        "manifest_sha256": "dd1b56e2124cfbdba4d9fa41737b913ef88eadad6274073d17c95676bba86ba6",
+        "ledger_digest": "e8d7558012f5191b842769c10f801dab98ae9556f7b75c6e7f11d84457e0cd9c"
+      },
+      {
+        "files": 8,
+        "delivered": true,
+        "calls": 0,
+        "tools": 3,
+        "input": 0,
+        "output": 0,
+        "cached": 0,
+        "missing": [],
+        "decision_retries": 0,
+        "outcome": "done",
+        "case": "holdout",
+        "arm": "learn",
+        "seconds": 0.220341,
+        "maintenance": 0,
+        "usage": [],
+        "versions": {
+          "csv": 2,
+          "json": 2
+        },
+        "hits": [
+          "csv",
+          "json"
+        ],
+        "gaps": [],
+        "published": null,
+        "recovered": false,
+        "writes": 1,
+        "manifest_sha256": "2a33cac9cfa6bba6cb81b4f078e5584d82a04ae95817a154bc9cd4caaa7d470f",
+        "ledger_digest": "ed45ae69664a14f791e790d42290ad148e01b893e8057c40dc00a3a2c799e2de"
+      },
+      {
+        "files": 8,
+        "delivered": true,
+        "calls": 2,
+        "tools": 3,
+        "input": 912,
+        "output": 36,
+        "cached": 384,
+        "missing": [],
+        "decision_retries": 0,
+        "outcome": "done",
+        "case": "holdout",
+        "arm": "frozen",
+        "seconds": 1.275535,
+        "maintenance": 0,
+        "usage": [
+          {
+            "input": 365,
+            "output": 18,
+            "cached": 128,
+            "ms": 453,
+            "purpose": "v6_goal",
+            "beijing_minute": "2026-12-31 13:12",
+            "projected": 0
+          },
+          {
+            "input": 547,
+            "output": 18,
+            "cached": 256,
+            "ms": 563,
+            "purpose": "v6_goal",
+            "beijing_minute": "2026-12-31 13:12",
+            "projected": 1
+          }
+        ],
+        "versions": {},
+        "hits": [],
+        "gaps": [
+          "csv",
+          "json"
+        ],
+        "published": null,
+        "recovered": false,
+        "writes": 1,
+        "manifest_sha256": "2a33cac9cfa6bba6cb81b4f078e5584d82a04ae95817a154bc9cd4caaa7d470f",
+        "ledger_digest": "3227ea03718d7d7d3086daeef2c0226a37227bd25d811ada433fb70de3e78795"
+      },
+      {
+        "files": 60,
+        "delivered": true,
+        "calls": 4,
+        "tools": 5,
+        "input": 2652,
+        "output": 72,
+        "cached": 1792,
+        "missing": [],
+        "decision_retries": 0,
+        "outcome": "done",
+        "case": "long",
+        "arm": "frozen",
+        "seconds": 3.113284,
+        "maintenance": 0,
+        "usage": [
+          {
+            "input": 383,
+            "output": 18,
+            "cached": 128,
+            "ms": 500,
+            "purpose": "v6_goal",
+            "beijing_minute": "2026-12-31 13:12",
+            "projected": 0
+          },
+          {
+            "input": 572,
+            "output": 18,
+            "cached": 384,
+            "ms": 781,
+            "purpose": "v6_goal",
+            "beijing_minute": "2026-12-31 13:12",
+            "projected": 1
+          },
+          {
+            "input": 758,
+            "output": 18,
+            "cached": 512,
+            "ms": 500,
+            "purpose": "v6_goal",
+            "beijing_minute": "2026-12-31 13:12",
+            "projected": 2
+          },
+          {
+            "input": 939,
+            "output": 18,
+            "cached": 768,
+            "ms": 531,
+            "purpose": "v6_goal",
+            "beijing_minute": "2026-12-31 13:12",
+            "projected": 3
+          }
+        ],
+        "versions": {},
+        "hits": [],
+        "gaps": [
+          "bin",
+          "csv",
+          "json",
+          "txt"
+        ],
+        "published": null,
+        "recovered": true,
+        "writes": 1,
+        "manifest_sha256": "27238164e58afb07feeb9b61fd386553e3332be78edaf904088e6203aff047d6",
+        "ledger_digest": "19f95178e875d8ddd28b15f5949794e22c0100642d208f6c9f7e33d26923ae0b"
+      },
+      {
+        "files": 60,
+        "delivered": true,
+        "calls": 1,
+        "tools": 5,
+        "input": 725,
+        "output": 18,
+        "cached": 256,
+        "missing": [],
+        "decision_retries": 0,
+        "outcome": "done",
+        "case": "long",
+        "arm": "learn",
+        "seconds": 1.432972,
+        "maintenance": 0,
+        "usage": [
+          {
+            "input": 725,
+            "output": 18,
+            "cached": 256,
+            "ms": 625,
+            "purpose": "v6_goal",
+            "beijing_minute": "2026-12-31 13:12",
+            "projected": 3
+          }
+        ],
+        "versions": {
+          "csv": 2,
+          "txt": 2,
+          "json": 2
+        },
+        "hits": [
+          "csv",
+          "json",
+          "txt"
+        ],
+        "gaps": [
+          "bin"
+        ],
+        "published": null,
+        "recovered": true,
+        "writes": 1,
+        "manifest_sha256": "27238164e58afb07feeb9b61fd386553e3332be78edaf904088e6203aff047d6",
+        "ledger_digest": "d6a9578ddc7e7dd4e3646d0f991f770d9f7e7d44dd09c2a42feb4d39a9e12bcb"
+      }
+    ],
+    "observed_delta_cny": "0.00"
+  }
+}

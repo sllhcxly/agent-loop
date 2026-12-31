@@ -1,6 +1,5 @@
 """Summarize a completed, audited local M5 run as Markdown."""
 from pathlib import Path
-import json
 import sys
 
 from m5_audit import ARMS, CASES, lines
