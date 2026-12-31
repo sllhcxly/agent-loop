@@ -20,6 +20,7 @@ from agent_loop.tools.base import Tool, ToolRegistry, ToolResult
 from agent_loop.v6 import operations as ops
 from agent_loop.v6.assets import Catalog, dispatch, manifest
 from agent_loop.v6.session import Session
+from agent_loop.v6 import inventory
 
 CFG = None  # The CLI explicitly opts in before creating a live client.
 CASES = {"first": ("txt csv", 1), "repeat": ("txt csv", 3),
@@ -141,10 +142,7 @@ def trial(root, case, arm):
                binding_protocol="host-pinned-v1")
     print(ident, flush=True)
     try:
-        dispatch(s, "start", {})
-        dispatch(s, "lookup", {"result": "inventory"})
-        dispatch(s, "plan", {"goals": [dict(id="G", objective="Inventory", checks=checks, permissions=scope)]})
-        dispatch(s, "select", {})
+        inventory.begin(s, checks, scope)
         catalog = Catalog(root / ("library" if arm == "learn" else "empty"))
         if arm in ("learn", "frozen"):
             row["plan"] = catalog.lookup(groups, True)
@@ -181,12 +179,7 @@ def trial(root, case, arm):
                 json.loads(output.read_bytes()) != expected):
             raise RuntimeError("output verification failed")
         proof = dict(result["evidence"], output=key)
-        dispatch(s, "submit", dict(goal="G", version=1, evidence=proof))
-        dispatch(s, "verify", dict(goal="G", version=1, verdict=dict.fromkeys(checks, True)))
-        dispatch(s, "reassess", {"reason": "verified"})
-        dispatch(s, "select", {})
-        dispatch(s, "accept", {"checks": proof})
-        dispatch(s, "deliver", {"receipt": entry["output"]})
+        inventory.finish(s, checks, proof, entry["output"])
         row["ok"] = s.read()["task"]["phase"] == "done"
         if arm == "learn" and case in ("first", "repeat", "variant"):
             start = perf_counter()

@@ -1,4 +1,6 @@
 """Project-scoped inventory assets. Cards are data, never executable source."""
+from contextlib import contextmanager
+from contextvars import ContextVar
 from pathlib import Path
 import platform
 from tempfile import TemporaryDirectory
@@ -14,8 +16,24 @@ PROFILES = {"txt", "csv", "json", "bin"}
 SCRIPT = [ops.READ, "manifest.render@1", ops.WRITE]
 
 
+_deployment = ContextVar("inventory_deployment", default=None)
+
+
+@contextmanager
+def deployment(label: str):
+    """Host-only extra compatibility boundary. Never replace OS or Python checks."""
+    require(isinstance(label, str) and label.strip(), "missing deployment label")
+    token = _deployment.set(label)
+    try:
+        yield
+    finally:
+        _deployment.reset(token)
+
+
 def environment():
-    return [platform.system(), platform.python_version()]
+    runtime = [platform.system(), platform.python_version()]
+    label = _deployment.get()
+    return runtime if label is None else [*runtime, label]
 
 
 def implementation():
