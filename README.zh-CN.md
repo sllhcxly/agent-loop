@@ -2,7 +2,7 @@
 
 **V6 研究预览版 · Python 3.12–3.13 · Apache-2.0**
 
-[English](README.md) · [架构与设计思路](docs/design.md) · [验证流程](WORKFLOW.md) · [实验报告](benchmarks/m5/FLASH.md)
+[English](README.md) · [架构与设计思路](docs/design.md) · [验证流程](WORKFLOW.md) · [实验报告](benchmarks/m5/FLASH.md) · [v0.6.0 发布说明](docs/releases/v0.6.0.md)
 
 Agent Loop 是一个研究如何复用已验证操作步骤的 Python 项目。它用文件清单演示一个问题：昨天处理过 TXT 和 CSV，今天多了 JSON，哪些决定需要重做？
 

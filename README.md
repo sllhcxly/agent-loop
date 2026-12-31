@@ -2,7 +2,7 @@
 
 **V6 research preview · Python 3.12–3.13 · Apache-2.0**
 
-[简体中文](README.zh-CN.md) · [Architecture & design](docs/design.md) · [Verification](WORKFLOW.md) · [Measurements](benchmarks/m5/FLASH.md)
+[简体中文](README.zh-CN.md) · [Architecture & design](docs/design.md) · [Verification](WORKFLOW.md) · [Measurements](benchmarks/m5/FLASH.md) · [v0.6.0 Release notes](docs/releases/v0.6.0.md)
 
 Agent Loop is a Python research project about reusing verified steps across tasks. Yesterday’s inventory covered TXT and CSV. Today’s batch adds JSON. Which decisions need repeating?
 
