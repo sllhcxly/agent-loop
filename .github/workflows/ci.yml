@@ -10,14 +10,18 @@ permissions:
 
 jobs:
   verify:
-    name: ${{ matrix.os }} / Python ${{ matrix.python }}
+    name: ${{ matrix.os }} / Python ${{ matrix.python }}${{ matrix.os == 'macos-latest' && ' + 3.13' || '' }}
     runs-on: ${{ matrix.os }}
     timeout-minutes: 20
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, windows-latest, macos-latest]
+        os: [ubuntu-latest, windows-latest]
         python: ["3.12", "3.13"]
+        # Keep both macOS checks on one hosted runner during capacity shortages.
+        include:
+          - os: macos-latest
+            python: "3.12"
     env:
       PYTHONUTF8: "1"
       UV_PYTHON_DOWNLOADS: never
@@ -32,3 +36,19 @@ jobs:
         run: python -m pip install uv==0.12.3
       - name: Verify source, measurements, charts and isolated wheel
         run: python scripts/check_install.py
+
+      - name: Set up Python 3.13 on the same Mac
+        if: runner.os == 'macOS' && !cancelled()
+        id: mac313
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - name: Verify macOS Python 3.13 in a fresh source tree
+        if: runner.os == 'macOS' && !cancelled() && steps.mac313.outcome == 'success'
+        run: |
+          set -eo pipefail
+          work=$(mktemp -d)
+          git archive HEAD | tar -x -C "$work"
+          cd "$work"
+          python -m pip install uv==0.12.3
+          python scripts/check_install.py
