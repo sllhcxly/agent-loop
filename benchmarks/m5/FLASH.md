@@ -2,10 +2,15 @@
 
 [Public data](flash-01.json) · [Local baseline](README.md) · [Shared design](REPRODUCE.md) · [中文结论](#中文结论)
 
-**The largest saving came from changing what the model reads.** On the 60-file
+**Compact receipts reduced long-task input tokens in this run.** On the 60-file
 Learn task, projecting three verified digest receipts reduced input from 3,829
 to 725 tokens. Output stayed at 18 tokens and the host recovered the interrupted
-write exactly once. The request took longer in this single pair.
+write exactly once. The end-to-end task took longer in this single pair.
+
+The case named `holdout` combines CSV and JSON after both profiles have
+already appeared. It tests reuse on a new combination within the sequence.
+It provides no blind test of a new domain or unseen operation.
+Only the long case exercises the injected post-write timeout.
 
 ## Four arms, five tasks each
 

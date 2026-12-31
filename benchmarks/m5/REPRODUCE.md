@@ -20,7 +20,7 @@ requires the raw run directory.
 
 [DeepSeek Flash comparison and receipt ablation](FLASH.md) · [Public data](flash-01.json)
 
-The 60-file Learn run used 3,847 tokens with full receipts and 743 with compact
+In the separate DeepSeek Flash study, the 60-file Learn run used 3,847 tokens with full receipts and 743 with compact
 receipts. Both recovered one interrupted write. Latency increased in this pair.
 
 ## Repeat live with your own local endpoint

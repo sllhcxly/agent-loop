@@ -2,15 +2,20 @@
 
 [Measurements](local-01.json) · [Reproduce or audit](REPRODUCE.md) · [中文解读](#中文解读)
 
-**Enabling cross-task reuse saved 54.0% elapsed time, 59.2% total tokens and
-69.2% model calls against the same V6 controller with an empty catalog.** Both
+**In this run, Learn recorded 54.0% less elapsed time, 59.2% fewer tokens and
+69.2% fewer model calls than the same V6 controller with an empty catalog.** Both
 delivered 5/5. This is a single ordered run of a fixed task family. No blind
 generalization or statistical speedup claim is intended.
 
 [DeepSeek Flash comparison and receipt ablation](FLASH.md) · [Public data](flash-01.json)
 
-The 60-file Learn run used 3,847 tokens with full receipts and 743 with compact
+In the separate DeepSeek Flash study, the 60-file Learn run used 3,847 tokens with full receipts and 743 with compact
 receipts. Both recovered one interrupted write. Latency increased in this pair.
+
+The case named `holdout` combines CSV and JSON after both profiles have
+already appeared. It tests reuse on a new combination within the sequence.
+It provides no blind test of a new domain or unseen operation.
+Only the long case exercises the injected post-write timeout.
 
 ## One measured run
 
